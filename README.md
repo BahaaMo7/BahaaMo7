@@ -23,17 +23,6 @@ I'm a software engineer and B.Sc. Management Information Systems student based i
 
 ---
 
-### Featured Work
-
-| Project | What I Built & Impact | Stack | Link |
-| :--- | :--- | :--- | :--- |
-| **Dentix Aesthetics (B2B Commerce Platform)** | **Shipped client production app** for a Dubai-based medical & dental equipment distributor serving licensed clinics across the UAE. Full-stack headless storefront with multi-category catalog, brand filtering, AED pricing/discounts, media storage, and B2B bulk inquiry workflows. | `Next.js` · `Medusa.js` · `TypeScript` · `Node.js` · `PostgreSQL` · `Supabase` | [Live Site](https://dentix-aesthetic.com/) |
-| **Real-Time Traffic Analytics Platform** | Owned **Stage 3 (Stream Processing)** in a 6-engineer DEPI capstone: 9 concurrent `PySpark` queries fanning out from `Kafka` into a 4-zone `MinIO` Medallion Lake and `PostgreSQL` Star Schema with **`0.50–0.96s`** alert latency, 8 Docker services, and **37/37** passing tests. | `Python` · `PySpark` · `Kafka` · `PostgreSQL` · `MinIO` · `FastAPI` · `Docker` | [Repository](https://github.com/nhahub/NHA-5-291) |
-| **Developer Portfolio** | Personal portfolio showcasing shipped client work, engineering projects, and technical experience with a responsive modern UI. | `Next.js` · `React` · `TypeScript` · `Tailwind CSS` · `Vercel` | [Live Site](https://bahaa-mohamed-portfolio-v1.vercel.app/) |
-| **Fainter — Desktop Image Filter Studio** | Co-developed a native Windows desktop image-processing utility supporting custom `3×3` / `5×5` convolution kernels, Gaussian/Box blur, unsharp mask, rank/mode filters, and real-time canvas preview. | `Python` · `Tkinter` · `Pillow` | [Repository](https://github.com/Amrr-Tarek/fainter) |
-
----
-
 ### Tech Stack
 
 **Languages**  
